@@ -67,7 +67,7 @@
 ---
 
 ## 📜 Certifications  
-✔️ **Full Stack Developer Bootcamp (React.js)** – GeeksforGeeks  
+✔️ **Full Stack Developer Bootcamp, React.js** – GeeksforGeeks  
 ✔️ **Introduction to MERN Stack** – Simplilearn  
 
 ---
