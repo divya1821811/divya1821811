@@ -81,7 +81,6 @@
 
 ## 📫 Connect with Me  
 
-🌐 Portfolio → [divyachalla.netlify.app](https://divyachalla.netlify.app)  
 💼 LinkedIn → [linkedin.com/in/divya-ch-503422295](https://www.linkedin.com/in/divya-ch-503422295)  
 🏆 HackerRank → [divyach200521](https://www.hackerrank.com/profile/divyach200521)  
 📧 Email → **divyachalla.2026@gmail.com**  
