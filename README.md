@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Frontend+Developer;MERN+Stack+Enthusiast;Full+Stack+Learner;Quick+Learner+%26+Problem+Solver;Passionate+about+Building+Web+Apps)](https://git.io/typing-svg)  
 
-🚀 Final-year **B.Tech CSE (IoT)** student with a **CGPA of 8.98**  
+ 
 💻 Passionate **Frontend Developer & MERN Stack Enthusiast**  
 🌱 Skilled in building **responsive, secure, and user-friendly web applications**  
 ✨ Love solving real-world problems through technology and design  
@@ -49,9 +49,7 @@
 🤖 A collection of AI websites & tools in one place.  
 ⚙️ Built with **HTML, CSS, JavaScript** | 🌟 Easy-to-use & responsive  
 
-### 🔹 [Marriage Invitation Website](#)  
-💍 A modern **animated wedding invitation** with parallax effects & scrolling animations.  
-⚙️ Built with **HTML, CSS, JavaScript** | 🌟 Creative & elegant design  
+
 
 ### 🔹 [Guess Master – React Game](#)  
 🎮 Fun **number guessing game** built with React.  
